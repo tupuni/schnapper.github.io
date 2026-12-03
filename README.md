@@ -8,7 +8,7 @@ Ce site contient des documents utiles pour les représentants des parents d'él�
 ## 2026-2027
 - [Procès-verbal de la réunion du Conseil d’école n° 1 du 04/11/2026](26-27/PV-conseil-ecole-1.pdf)
 - [Points pour l'ODJ du 1er conseil d'école](https://docs.numerique.gouv.fr/docs/b19943d9-3c2b-4fe9-a108-a2320b6bc62d/)
-- [Compte rendu comission menus du 24/09/26](26-27/Compte-rendu-comission-menus-240926.pdf)
+- [Compte rendu commission menus du 24/09/26](26-27/Compte-rendu-commission-menus-240926.pdf)
 
 
 ## 2025-2026
