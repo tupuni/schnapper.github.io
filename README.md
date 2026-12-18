@@ -14,7 +14,7 @@ Ce site contient des documents utiles pour les représentants des parents d'él�
 ## 2025-2026
 - [Procès-verbal de la réunion du Conseil d’école n° 3 du 16/06/2026](25-26/PV-conseil-ecole-3.pdf)
 - [Fête de l'école Schnapper 19 Juin 2026](25-26/fete-ecole-2026.md)
-- [Procès-verbal de la commission des menus du 10.06.26](25-26/2026-06-10_CR - Commission des menus - 10.06.26.pdf)
+- [Procès-verbal de la commission des menus du 10.06.26](25-26/2026-06-10_CR-Commission-des-menus-10.06.26.pdf)
 - [Notes de la réunion du 23 Mai 2026](https://semestriel.framapad.org/p/0g9atg6r7j-alex?lang=fr)
 - [Procès-verbal de la réunion du Conseil d’école n° 2 du 10/03/2026](25-26/PV-conseil-ecole-2.pdf)
 - [Procès-verbal de la réunion du Conseil d’école n° 1 du 04/11/2025](25-26/PV-conseil-ecole-1.pdf)
